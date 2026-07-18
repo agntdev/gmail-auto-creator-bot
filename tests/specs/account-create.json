@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Create Account",
+    "steps": [
+      {
+        "expect": [
+          {
+            "method": "sendMessage",
+            "payload": {
+              "text": "Initiate Gmail account creation workflow"
+            }
+          }
+        ],
+        "send": {
+          "callback": "account:create"
+        }
+      }
+    ]
+  }
+]
